@@ -1,0 +1,40 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Element Only Navigation </title>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li>Home</li>
+            <li>About me</li>
+            <li>Hire me </li>
+        </ul>
+    </nav>
+
+
+    <div class="container">
+        <p>Hey this is the Simple website 
+        </p>
+    </div>
+
+
+    <script>
+        let firstchild = document.body.firstChild
+        console.log("First Child",firstchild) // return a "text"
+
+        let firstelement = document.body.firstElementChild
+        console.log("First Element ", firstelement)
+
+        let lastelement = document.body.lastElementChild
+        console.log("Last Element ", lastelement)
+
+        const colorchg = () => {
+            document.body.firstElementChild.style.background = 'red'
+        }
+
+ 
+    </script>
+</body>
+</html>

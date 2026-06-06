@@ -1,0 +1,37 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matches , Closest , contain</title>
+</head>
+<body>
+    <div class="container">
+        <p class="message">Hello , World </p>
+    </div>
+</body>
+
+<script>
+    let msg = document.querySelector('.message')
+
+    if(msg.matches('.message')){
+        console.log("Yes its Available ")
+    }else{
+        console.log("No , Not available ")
+    }
+
+
+    const container = msg.closest('.container')
+    const container1 = msg.closest('.message')
+    console.log(container)
+    console.log(container1)
+
+
+    //Contains 
+    if(container.contains(msg)){
+        console.log("Yes")
+    }
+    else{
+        console.log("No")
+    }
+</script>
+</html>

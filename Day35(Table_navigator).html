@@ -1,0 +1,68 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table navigator </title>
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <table class="table">
+  <thead>
+    <tr>
+      <th scope="col">#</th>
+      <th scope="col">First</th>
+      <th scope="col">Last</th>
+      <th scope="col">Handle</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">1</th>
+      <td>Mark</td>
+      <td>Otto</td>
+      <td>@mdo</td>
+    </tr>
+    <tr>
+      <th scope="row">2</th>
+      <td>Jacob</td>
+      <td>Thornton</td>
+      <td>@fat</td>
+    </tr>
+    <tr>
+      <th scope="row">3</th>
+      <td>John</td>
+      <td>Doe</td>
+      <td>@social</td>
+    </tr>
+  </tbody>
+</table>
+</body>
+<script>
+    let t = document.body.firstElementChild.firstElementChild
+    console.log(t)
+
+    console.log(t.rows)
+    console.log(t.caption)
+    console.log(t.tHead)
+    console.log(t.tFoot)
+    console.log(t.tBodies)
+    console.log(t.rows)
+
+    // accessing the first row of the table 
+    for(let i = 0 ; i < t.rows.length; i++){
+        let row = t.rows[i]
+        console.log(row)
+    }
+
+
+    //accessing column inside
+    let row = t.rows[0]
+    for(let i = 0 ; i < row.cells.length; i++){
+        let cell = row.cells[i]
+        console.log(cell)
+    }
+
+
+</script>
+ <script async src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js" crossorigin="anonymous"></script>
+</html>

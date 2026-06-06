@@ -1,0 +1,33 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+    const ran = Math.floor(Math.random() * 100)+1
+
+    let guass = prompt("Guass Between 1 to 100")
+    let turn = 0
+
+
+    while(guass != ran){
+        if(guass < ran){
+            guass = prompt("less than target , Try again")
+        }else{
+            guass = prompt("Greater than target , Try again")
+        }
+        turn++
+    }
+
+    const score = 100 - turn
+    alert(`Congrates ! Your Score ${score}`)
+    console.log(`Congrates ! Your Score ${score}`)
+
+
+
+</script>
+</html>

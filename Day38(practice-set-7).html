@@ -1,0 +1,42 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice Set - 7 </title>
+</head>
+<body>
+    <nav>
+        <li>Home</li>
+        <li>About us</li>
+        <li>History</li>
+        <li>Blog</li>
+        <li>Contact</li>
+
+    </nav>
+    
+</body>
+
+<script>
+    // Q1 . Create a navbar and change the color to red .
+    Array.from(document.getElementsByTagName("nav")).forEach(element => {
+        console.log(element)
+        element.style.color = 'red'   // by using this you can color all element
+        element.lastElementChild.style.color = "Green" //by using this you can color a last element 
+
+
+    });
+
+
+
+    // document.getElementsByTagName("nav")[0].firstElementChild.style.color = 'red'
+
+
+    //Q4 . color the background of all li tag
+    Array.from(document.getElementsByTagName('li')).forEach((i) => {
+        i.style.backgroundColor = 'cyan'
+    })
+
+
+    
+</script>
+</html>

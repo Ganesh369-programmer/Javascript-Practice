@@ -1,0 +1,27 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parents And Siblings</title>
+</head>
+<body>
+    <div>
+        <p>Just Timepasss </p>
+        <div class="first">First</div>
+        <div class="second">Second</div>
+    </div>
+
+    
+</body>
+<script>
+    console.log(document.body.firstElementChild)
+    console.log(document.body.firstElementChild.nextElementSibling)
+
+    //trying to Access parentElement and parentNode
+    let p = document.querySelector('p')
+    console.log("Parent Element",p.parentElement)
+    console.log("Parent Node" , p.parentNode)
+
+    console.log("Child node",p.childNodes)
+</script>
+</html>
