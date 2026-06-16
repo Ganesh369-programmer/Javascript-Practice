@@ -1,0 +1,53 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events </title>
+
+    <style>
+        .siz{
+            font-size: 40vh;
+            background-color: rgb(0, 0, 0);
+            color: white;
+        }
+
+        .siz1{
+           font-size: 40vh;
+            background-color: rgb(0, 0, 0);
+            color: rgb(255, 0, 0);
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <button onclick="alert('why are you G**y')"> Just Press</button>
+        <button onclick="let a = 69; console.log(a+69)">Just press 2</button>
+
+        <button id="colorch">Color Changer</button>
+        <button id="colorch2">Repeat Color Changer</button>
+    </div>
+
+
+    <div id="first">
+        <span class="red" id="s">
+            Heloo World !
+        </span>
+    </div>
+</body>
+<script>
+    let container = document.getElementById('container')
+    container.onclick = function() {
+        console.log("Hey , This is Logged")
+    }
+
+    let ch = document.getElementById('colorch')
+    ch.onclick = function(){
+        first.classList = 'siz'
+    }
+
+    let ch2 = document.getElementById('colorch2')
+    ch2.onclick = function(){
+        first.classList = 'siz1'
+    }
+</script>
+</html>

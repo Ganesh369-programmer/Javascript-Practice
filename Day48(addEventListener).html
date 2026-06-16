@@ -1,0 +1,32 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Event Listener</title>
+</head>
+<body>
+    <div id="container">
+        <button id="btn">Click Me</button>
+    </div>
+</body>
+
+<script>
+    const ask = prompt("What is Your favorite No ? ")
+    const btn = document.getElementById('btn')
+
+    const x = function(e){
+        alert("Hello , World")
+    }
+
+    const y = function(e){
+        alert("help World")
+    }
+
+    btn.addEventListener('click',x)
+    btn.addEventListener('dblclick' , y)
+
+    if(ask === '1'){
+        btn.removeEventListener('click' , x)
+    }
+</script>
+</html>

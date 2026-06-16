@@ -1,0 +1,24 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=c, initial-scale=1.0">
+    <title>Insert Adjacent</title>
+</head>
+<body>
+    <div id="first">
+        I am First Element
+    </div>
+</body>
+
+<script>
+    let a = document.getElementById('first')
+
+    a.insertAdjacentHTML('beforebegin', '<div class="test" ><h1>BeforeBegine </h1></div>')
+    a.insertAdjacentHTML('afterbegin', '<div class="test" ><h1>AfterBegine </h1></div>')  //after the div 
+    a.insertAdjacentHTML('beforeend' , '<div class="test" ><h1>BeforeEnd </h1></div>')
+    a.insertAdjacentHTML('afterend' , '<div class="test" ><h1>AfterEnd </h1></div>')
+
+
+    // a.remove()   //remove all element which is inside the div s
+</script>
+</html>

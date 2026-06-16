@@ -1,0 +1,22 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>setTimeout , setInterval , clearInterval</title>
+</head>
+<body>
+    
+</body>
+<script>
+    var interval = setTimeout(function() {
+        alert("what are you doing ");
+    } , 1000);
+
+    clearTimeout(interval)
+
+    var interval2 = setInterval(function() {
+        alert("Why are you here ")
+    }, 5000)
+    clearInterval(interval2)
+</script>
+</html>

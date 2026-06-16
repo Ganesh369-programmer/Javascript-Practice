@@ -1,0 +1,58 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class Name</title>
+    <style>
+        html,body{
+            margin: 0;
+            padding: 0;
+        }
+
+        .red{
+            background-color: blue;
+        }
+
+        .text-dark{
+            color:rgb(247, 247, 247);
+        }
+
+        .bg{
+            background-color: cyan;
+        }
+
+        .yellow{
+            font-size: 10vh;
+        }
+    </style>
+</head>
+<body>
+    <div id="first">
+        <span class="red" id="s">
+            Heloo World !
+        </span>
+    </div>
+</body> 
+
+<script>
+    first.className = "red text-dark";
+    first.className += " bg"; //leave some space here 
+    s.className = "yellow"
+
+
+    console.log(first.classList)
+    first.classList.remove('text-dark')  //use for remove the element 
+
+    first.classList.add('text-dark')
+
+
+    //using Toggle
+    // first.classList.toggle('text-dark')
+
+    //use for check the perticular method is used or not 
+    console.log("Contains",first.classList.contains('text-dark'))
+    first.classList.toggle('text-dark')
+    console.log("contains",first.classList.contains('text-dark'))
+
+</script>
+</html>

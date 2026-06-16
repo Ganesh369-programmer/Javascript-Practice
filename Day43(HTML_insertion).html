@@ -1,0 +1,46 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>(Day 43)HTML insertion method</title>
+</head>
+<body>
+    <div class="container">
+        <div id="first">
+            I am first Element 
+            
+        </div>
+    </div>
+</body>
+<script>
+    let a = document.getElementsByTagName('div')[0]
+
+    //CreateElement to Insert HTML
+    let div = document.createElement('div')
+    div.innerHTML = '<h1>Hello World (appendChild)</h1>'
+    a.appendChild(div)
+
+
+    //prepend
+    let div1 = document.createElement('div')
+    div1.innerHTML = '<h1> Heloo (prepend) </h1>'
+    a.prepend(div1)
+
+    //before
+    let div2 = document.createElement('div')
+    div2.innerHTML = '<h1>Heloo (before) </h1>'
+    a.before(div2)
+
+    //After
+    let div3 = document.createElement('div')
+    div3.innerHTML = '<h1> heloo (after) </h1>'
+    a.after(div3)
+
+    //replaceWith
+    let div4 = document.createElement('div')
+    div4.innerHTML = '<h1> heloo (replaceWith) </h1>'
+    a.replaceWith(div4)
+    
+
+</script>
+</html>

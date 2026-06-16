@@ -1,0 +1,37 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attribute method</title>
+</head>
+<body>
+    <div id="first" class="hey">
+        Hey , i am a First div 
+    </div>
+
+</body>
+
+<script>
+    //getAttribute
+    let first = document.getElementById('first')
+    let a = first.getAttribute('class')
+    console.log(a)
+
+    //hasAttribute
+    console.log(first.hasAttribute('class')) //check it contain 'class' attribute or not
+    console.log(first.hasAttribute('style')) // return False
+    console.log(first.hasAttribute('hidden')) // return False
+
+    //setAttribute
+    first.setAttribute('hidden', 'true')
+    console.log('Hidden :', first.hasAttribute('hidden')) //true
+
+    //removeAttribute
+    first.removeAttribute('hidden')
+
+
+
+
+
+</script>
+</html>

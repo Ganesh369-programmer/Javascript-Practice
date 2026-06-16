@@ -1,0 +1,35 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InnerHTML and outerHTML</title>
+</head>
+<body>
+    <span id="first" >This is 41 Days </span>
+    <span id="snd">This is Outer html</span>
+</body>
+
+    <script>
+        console.dir(document.getElementsByTagName('span'))
+
+        //using innerHTML
+        console.log("innerHTML:- ",first.innerHTML)
+        first.innerHTML = "<h1>Hey , i am working on Day 42</h1>"  // modification
+        console.log(first.innerHTML)
+
+
+        //using outerHTML
+        console.log("outerHTML:- ", snd.outerHTML)
+        snd.outerHTML = "<h1> This is outer HTML</h1>"
+
+
+        //using textContent
+        console.log(first.textContent)
+        first.textContent = "why are you working "
+
+        //hidden
+        document.getElementsByTagName('span')[0].hidden = true
+
+
+    </script>
+</html>
